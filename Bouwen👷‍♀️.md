@@ -8,3 +8,15 @@ In het begin wist ik niet precies hoe alles werkte. Ik gebruikte de code van de 
 
 <img width="233" alt="Schermafbeelding 2023-10-16 om 15 08 59" src="https://github.com/Naddybs/your-tribe-profile-card/assets/144009698/b9fce3e1-8579-47af-9f11-823334730e79">
 </details>
+
+<details><summary>Definitieve eigen versie</summary>
+
+<a>https://naddybs.github.io/your-tribe-profile-card/</a>
+voorkant:
+<img width="563" alt="Schermafbeelding 2023-10-16 om 15 12 04" src="https://github.com/Naddybs/your-tribe-profile-card/assets/144009698/39c70f7a-277b-4a2e-8511-d703f7259610">
+*hover effect*
+achterkant:
+<img width="589" alt="Schermafbeelding 2023-10-16 om 15 12 26" src="https://github.com/Naddybs/your-tribe-profile-card/assets/144009698/9ac415a0-5501-4815-a7d4-b76245971aa9">
+
+
+
