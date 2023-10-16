@@ -12,9 +12,9 @@ In het begin wist ik niet precies hoe alles werkte. Ik gebruikte de code van de 
 ### Visuele hiërarchie 🅰️
 Bij het maken van mijn visitekaartje heb ik visuele hiërarchie toegepast door de belangrijkste informatie op te laten vallen. Dit heb ik gedaan door:
 
-Kleurcontrast Ik heb kleurcontrasten gebruikt om elementen zoals bijvoorbeeld mijn naam op te laten vallen in tegenstelling tot mijn achtergrond.
-Lettergrootte en stijl Ik heb verschillende lettergroottes gebruikt om de titel te onderscheiden. Mijn naam springt naar voren door de grootte en de tekststijl.
-Positie op het scherm Ik heb elementen strategisch geplaatst op basis van hun belang. Mijn naam is boven aan en mijn foto staat centraal in het midden en op de achterkant vindd je verdere informatie.
+* **Kleurcontrast** Ik heb kleurcontrasten gebruikt om elementen zoals bijvoorbeeld mijn naam op te laten vallen in tegenstelling tot mijn achtergrond.
+* **Lettergrootte en stijl** Ik heb verschillende lettergroottes gebruikt om de titel te onderscheiden. Mijn naam springt naar voren door de grootte en de tekststijl.
+* **Positie op het scherm** Ik heb elementen strategisch geplaatst op basis van hun belang. Mijn naam is boven aan en mijn foto staat centraal in het midden en op de achterkant vindd je verdere informatie.
 
 <details><summary>Definitieve eigen versie</summary>
 
