@@ -26,7 +26,8 @@ In deze fase heb ik het belang geleerd van het maken van schetsen. Voordat ik be
 Visuele hiërarchie is belangrijk in webdesign. Het vertelt mensen waar ze moeten kijken en welke dingen op het scherm het belangrijkst zijn. Dat doe je door bepaalde belangrijke elementen opvallender te maken. Dit helpt om de boodschap  duidelijk over te brengen en de gebruiker te begeleiden bij het begrijpen van de inhoud.
 
 <details><summary> Visuele hiërarchie schetsen </summary>
-.
+<img width="387" alt="Schermafbeelding 2023-10-16 om 16 28 13" src="https://github.com/Naddybs/your-tribe-profile-card/assets/144009698/fcd7ba91-6467-43c5-8b02-b68771224e69">
+
 </details>
 
 
