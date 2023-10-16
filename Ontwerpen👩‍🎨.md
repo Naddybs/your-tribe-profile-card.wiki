@@ -15,10 +15,21 @@ In deze fase heb ik het belang geleerd van het maken van schetsen. Voordat ik be
 
 <img width="296" alt="Schermafbeelding 2023-10-16 om 14 50 59" src="https://github.com/Naddybs/your-tribe-profile-card/assets/144009698/c3bbfdd8-d705-4ba9-983b-c12bc0edea11">
 
-
 </details>
 
 <details><summary>Breakdown schets</summary>
 <img width="338" alt="Schermafbeelding 2023-10-16 om 14 51 27" src="https://github.com/Naddybs/your-tribe-profile-card/assets/144009698/17ef4c12-51d6-4d46-9d13-18a947d0d71e">
 </details>
+
+### Visuele hiërarchie 🅰️
+
+Visuele hiërarchie is belangrijk in webdesign. Het vertelt mensen waar ze moeten kijken en welke dingen op het scherm het belangrijkst zijn. Dat doe je door bepaalde belangrijke elementen opvallender te maken. Dit helpt om de boodschap  duidelijk over te brengen en de gebruiker te begeleiden bij het begrijpen van de inhoud.
+
+Bij het maken van mijn visitekaartje heb ik visuele hiërarchie toegepast door de belangrijkste informatie op te laten vallen. Dit heb ik gedaan door:
+* **Kleurcontrast** Ik heb kleurcontrasten gebruikt om elementen zoals bijvoorbeeld mijn naam op te laten vallen in tegenstelling tot mijn achtergrond.
+* **Lettergrootte en stijl** Ik heb verschillende lettergroottes gebruikt om de titel te onderscheiden. Mijn naam springt naar voren door de grootte en de tekststijl.
+* **Positie op het scherm** Ik heb elementen strategisch geplaatst op basis van hun belang. Mijn naam is boven aan en mijn foto staat centraal in het midden en op de achterkant vindd je verdere informatie.
+
+
+
 
